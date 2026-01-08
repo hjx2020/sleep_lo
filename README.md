@@ -2,9 +2,13 @@
 
 **Your Personal Sanctuary for Sleep & Relaxation.**
 
-Sleep Lo is a glassmorphic white noise and ambient sound generator designed to help you focus, relax, or sleep better. Built with React, TypeScript, and the Web Audio API, it offers a high-fidelity audio experience with zero looping artifacts for generated noise.
+Sleep Lo is a vibecoded glassmorphic white noise and ambient sound generator designed to help you focus, relax, or sleep better. Built with React, TypeScript, and the Web Audio API, the project was rapidly prototyped through exploratory, iterative ("vibe-driven") development, delivering high-fidelity audio with zero looping artifacts for generated noise.
 
-![Sleep Lo Preview](docs/preview.png)
+<p align="center">
+  <img src="docs/preview.png" width="75%" alt="Sleep Lo Desktop" />
+  &nbsp;
+  <img src="docs/preview_ios.png" width="20%" alt="Sleep Lo Mobile" />
+</p>
 
 ## ✨ Features
 

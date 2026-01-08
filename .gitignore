@@ -37,5 +37,5 @@ capacitor.config.ts.timestamp
 ._*
 
 # Screenshots/Docs
-docs/
-!docs/preview.png
+# docs/
+# !docs/preview.png
